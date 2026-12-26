@@ -1,0 +1,33 @@
+# ===== Android SDK / 构建环境 =====
+# Android SDK 安装目录，按本机实际路径填写（Windows 示例）
+sdk.dir=D\:\\Android_SDK
+# CMake 安装目录（如本机未安装可删除本行）
+cmake.dir=D\:\\Android_SDK\\cmake\\3.22.1
+
+# ===== 后端地址 =====
+# Android 模拟器访问宿主机使用 10.0.2.2；真机调试请填写电脑的局域网 IP
+API_BASE_URL=http\://10.0.2.2\:8000
+
+# ===== 高德地图 =====
+AMAP_ANDROID_KEY=your_amap_android_key
+AMAP_WEB_KEY=your_amap_web_service_key
+AMAP_BASE_URL=https\://restapi.amap.com
+
+# ===== 讯飞虚拟人 =====
+XFYUN_AVATAR_APP_ID=your_xfyun_app_id
+XFYUN_AVATAR_API_KEY=your_xfyun_api_key
+XFYUN_AVATAR_API_SECRET=your_xfyun_api_secret
+XFYUN_AVATAR_SCENE_ID=your_scene_id
+XFYUN_AVATAR_ID=your_avatar_id
+XFYUN_AVATAR_SERVER_URL=wss\://avatar.cn-huadong-1.xf-yun.com/v1/interact
+XFYUN_AVATAR_TTS_VCN=x4_lingxiaoying_assist
+
+# ===== LLM =====
+AGENT_LLM_API_KEY=your_llm_api_key
+AGENT_LLM_BASE_URL=https\://api.deepseek.com
+AGENT_LLM_MODEL=deepseek-v4-pro
+AGENT_LLM_WIRE_API=chat_completions
+AGENT_LLM_REASONING_EFFORT=
+
+# ===== 数字人 =====
+duixModelName=Amelia

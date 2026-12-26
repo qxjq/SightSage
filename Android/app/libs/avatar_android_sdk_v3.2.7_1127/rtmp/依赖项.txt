@@ -1,0 +1,2 @@
+流协议选择rtmp时，增加以下依赖：
+implementation 'tv.danmaku.ijk.media:ijkplayer-exo:0.8.8'

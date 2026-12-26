@@ -1,0 +1,162 @@
+{
+  "suite": "sightsage_agent_eval",
+  "version": 1,
+  "description": "Core regression cases for SightSage agent behavior, profile isolation, model status, streaming, and local retrieval.",
+  "cases": [
+    {
+      "id": "api_health",
+      "name": "Health endpoint is available",
+      "category": "api",
+      "type": "api",
+      "method": "GET",
+      "path": "/health",
+      "expect": {
+        "status_code": 200,
+        "json_equals": {
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "id": "agent_status_model_and_amap",
+      "name": "Agent exposes DeepSeek answer model and Amap place status",
+      "category": "config",
+      "type": "api",
+      "method": "GET",
+      "path": "/api/v1/agent/status",
+      "expect": {
+        "status_code": 200,
+        "json_equals": {
+          "answer_llm_model": "deepseek-v4-flash"
+        },
+        "json_in": {
+          "answer_llm_status": ["active"],
+          "amap_place_status": ["enabled", "active", "configured"]
+        },
+        "json_min": {
+          "core_modules.retriever.chunks": 1,
+          "core_modules.retriever.attractions": 1
+        }
+      }
+    },
+    {
+      "id": "guest_tourist_id_cannot_load_official_profile",
+      "name": "Anonymous request cannot load official behavior profile from tourist_id",
+      "category": "profile",
+      "type": "chat",
+      "payload": {
+        "session_id": "eval_guest_profile_isolation",
+        "text": "我的偏好",
+        "tourist_id": "U00001"
+      },
+      "expect": {
+        "status_code": 200,
+        "json_equals": {
+          "assistant_mode": "native_fast_path"
+        },
+        "tool_results_include": ["profile_tool"],
+        "answer_contains": ["暂时还没有"],
+        "answer_not_contains": ["登录画像", "历史偏好类型", "上海解小秀"]
+      }
+    },
+    {
+      "id": "bound_seed_user_loads_official_profile",
+      "name": "Seed login account loads official behavior profile",
+      "category": "profile",
+      "type": "chat",
+      "auth": {
+        "mode": "login",
+        "phone": "19900000001",
+        "password": "12345678",
+        "expect_user": {
+          "tourist_profile_id": "U00001"
+        }
+      },
+      "payload": {
+        "session_id": "eval_bound_profile",
+        "text": "我的偏好"
+      },
+      "expect": {
+        "status_code": 200,
+        "json_equals": {
+          "assistant_mode": "native_fast_path"
+        },
+        "tool_results_include": ["profile_tool"],
+        "answer_contains": ["登录画像", "历史偏好类型", "上海解小秀"],
+        "answer_not_contains": ["暂时还没有"]
+      }
+    },
+    {
+      "id": "new_registered_user_has_no_official_profile",
+      "name": "New registered account starts without official behavior profile",
+      "category": "profile",
+      "type": "chat",
+      "auth": {
+        "mode": "register",
+        "name": "EvalNoProfile",
+        "phone": "${unique_phone}",
+        "password": "12345678",
+        "expect_user": {
+          "tourist_profile_id": null
+        }
+      },
+      "payload": {
+        "session_id": "eval_new_user_no_profile",
+        "text": "我的偏好"
+      },
+      "expect": {
+        "status_code": 200,
+        "json_equals": {
+          "assistant_mode": "native_fast_path"
+        },
+        "tool_results_include": ["profile_tool"],
+        "answer_contains": ["暂时还没有"],
+        "answer_not_contains": ["登录画像", "历史偏好类型"]
+      }
+    },
+    {
+      "id": "greeting_fast_path",
+      "name": "Greeting uses native fast path and greeting tool",
+      "category": "fast_path",
+      "type": "chat",
+      "payload": {
+        "session_id": "eval_greeting_fast_path",
+        "text": "你好"
+      },
+      "expect": {
+        "status_code": 200,
+        "json_equals": {
+          "assistant_mode": "native_fast_path"
+        },
+        "tool_results_include": ["greeting_tool"],
+        "answer_contains": ["SightSage"]
+      }
+    },
+    {
+      "id": "stream_greeting_smoke",
+      "name": "Streaming chat returns status, token, and done events",
+      "category": "stream",
+      "type": "stream",
+      "payload": {
+        "session_id": "eval_stream_greeting",
+        "text": "你好"
+      },
+      "expect": {
+        "status_code": 200,
+        "body_contains": ["event: status", "event: token", "event: done", "SightSage"]
+      }
+    },
+    {
+      "id": "retriever_known_attraction_hit",
+      "name": "Local scenic retriever hits known Ningbo attraction",
+      "category": "retriever",
+      "type": "retriever",
+      "query": "宁波方特东方神画 主题乐园",
+      "top_k": 5,
+      "expect": {
+        "min_results": 1,
+        "top_attraction_contains": "宁波方特东方神画"
+      }
+    }
+  ]
+}

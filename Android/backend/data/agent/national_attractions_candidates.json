@@ -1,0 +1,457 @@
+{
+  "cities": [
+    "桂林"
+  ],
+  "chunks": [
+    {
+      "id": "258ba9b082f14a15a89f5347ef8a3ea8",
+      "text": "景点名称：象鼻山景区\n景点类型：风景名胜;风景名胜;国家级景点\n城市：桂林市\n地址：民主路1号",
+      "metadata": {
+        "chunk_id": "258ba9b082f14a15a89f5347ef8a3ea8",
+        "source": "amap_place_search",
+        "attraction_name": "象鼻山景区",
+        "attraction_type": "风景名胜;风景名胜;国家级景点",
+        "chunk_index": 0,
+        "content_hash": "92151e3a2cd03f7691e70507b9f2c611",
+        "address": "民主路1号",
+        "city": "桂林市",
+        "district": "象山区",
+        "source_excel": "",
+        "latitude": 25.267579,
+        "longitude": 110.296573
+      }
+    },
+    {
+      "id": "aaf9bc40619d935361b413417153204c",
+      "text": "景点名称：遇龙河景区\n景点类型：风景名胜;风景名胜;风景名胜\n城市：桂林市\n地址：090乡道",
+      "metadata": {
+        "chunk_id": "aaf9bc40619d935361b413417153204c",
+        "source": "amap_place_search",
+        "attraction_name": "遇龙河景区",
+        "attraction_type": "风景名胜;风景名胜;风景名胜",
+        "chunk_index": 1,
+        "content_hash": "a84b0ed20e67c8f07acae4bf4f49ba22",
+        "address": "090乡道",
+        "city": "桂林市",
+        "district": "阳朔县",
+        "source_excel": "",
+        "latitude": 24.77753,
+        "longitude": 110.433115
+      }
+    },
+    {
+      "id": "3a2c8559d05072f9211adf5e7944341b",
+      "text": "景点名称：兴坪古镇\n景点类型：风景名胜;风景名胜;风景名胜\n城市：桂林市\n地址：兴坪镇新街146号",
+      "metadata": {
+        "chunk_id": "3a2c8559d05072f9211adf5e7944341b",
+        "source": "amap_place_search",
+        "attraction_name": "兴坪古镇",
+        "attraction_type": "风景名胜;风景名胜;风景名胜",
+        "chunk_index": 2,
+        "content_hash": "fc5824a54ae9d87b71286cf41c8e3c91",
+        "address": "兴坪镇新街146号",
+        "city": "桂林市",
+        "district": "阳朔县",
+        "source_excel": "",
+        "latitude": 24.916611,
+        "longitude": 110.530606
+      }
+    },
+    {
+      "id": "bdad400e89738b5eaf1fc941c2728e6d",
+      "text": "景点名称：阳朔西街\n景点类型：风景名胜;风景名胜相关;旅游景点\n城市：桂林市\n地址：西街117号",
+      "metadata": {
+        "chunk_id": "bdad400e89738b5eaf1fc941c2728e6d",
+        "source": "amap_place_search",
+        "attraction_name": "阳朔西街",
+        "attraction_type": "风景名胜;风景名胜相关;旅游景点",
+        "chunk_index": 3,
+        "content_hash": "2b85aaba246a85613d6baac52f1ee022",
+        "address": "西街117号",
+        "city": "桂林市",
+        "district": "阳朔县",
+        "source_excel": "",
+        "latitude": 24.773869,
+        "longitude": 110.493986
+      }
+    },
+    {
+      "id": "556e61a9b902884ac05edcc7a7168a8c",
+      "text": "景点名称：漓江景区\n景点类型：风景名胜;风景名胜;国家级景点\n城市：桂林市\n地址：磨盘山",
+      "metadata": {
+        "chunk_id": "556e61a9b902884ac05edcc7a7168a8c",
+        "source": "amap_place_search",
+        "attraction_name": "漓江景区",
+        "attraction_type": "风景名胜;风景名胜;国家级景点",
+        "chunk_index": 4,
+        "content_hash": "69fb43c4458d37d0296467beb3b056c1",
+        "address": "磨盘山",
+        "city": "桂林市",
+        "district": "灵川县",
+        "source_excel": "",
+        "latitude": 25.147445,
+        "longitude": 110.431685
+      }
+    },
+    {
+      "id": "8c8715044b13ce442ae066b594a908a4",
+      "text": "景点名称：十里画廊\n景点类型：风景名胜;风景名胜;风景名胜\n城市：桂林市\n地址：抗战路219号",
+      "metadata": {
+        "chunk_id": "8c8715044b13ce442ae066b594a908a4",
+        "source": "amap_place_search",
+        "attraction_name": "十里画廊",
+        "attraction_type": "风景名胜;风景名胜;风景名胜",
+        "chunk_index": 5,
+        "content_hash": "5c68c78842f566c0c2c610996206d9f5",
+        "address": "抗战路219号",
+        "city": "桂林市",
+        "district": "阳朔县",
+        "source_excel": "",
+        "latitude": 24.749369,
+        "longitude": 110.476517
+      }
+    },
+    {
+      "id": "048487ba878c42d7562bb76a638bfddc",
+      "text": "景点名称：阳朔漓江景区\n景点类型：风景名胜;风景名胜;国家级景点\n城市：桂林市\n地址：兴坪古镇兴坪码头附近",
+      "metadata": {
+        "chunk_id": "048487ba878c42d7562bb76a638bfddc",
+        "source": "amap_place_search",
+        "attraction_name": "阳朔漓江景区",
+        "attraction_type": "风景名胜;风景名胜;国家级景点",
+        "chunk_index": 6,
+        "content_hash": "ff7a5cd3d62a2ef083e548929fca0037",
+        "address": "兴坪古镇兴坪码头附近",
+        "city": "桂林市",
+        "district": "阳朔县",
+        "source_excel": "",
+        "latitude": 24.91672,
+        "longitude": 110.526334
+      }
+    },
+    {
+      "id": "1ba8a4abf997d8279951b7b7b7285783",
+      "text": "景点名称：龙脊梯田风景名胜区\n景点类型：风景名胜;风景名胜;国家级景点\n城市：桂林市\n地址：龙脊镇",
+      "metadata": {
+        "chunk_id": "1ba8a4abf997d8279951b7b7b7285783",
+        "source": "amap_place_search",
+        "attraction_name": "龙脊梯田风景名胜区",
+        "attraction_type": "风景名胜;风景名胜;国家级景点",
+        "chunk_index": 7,
+        "content_hash": "e23b3ab74579b35792c3f486e3eea118",
+        "address": "龙脊镇",
+        "city": "桂林市",
+        "district": "龙胜各族自治县",
+        "source_excel": "",
+        "latitude": 25.770717,
+        "longitude": 110.140047
+      }
+    },
+    {
+      "id": "a8c33dc49d12f5b622d3d18a39fb3418",
+      "text": "景点名称：独秀峰·王城景区\n景点类型：风景名胜;风景名胜;国家级景点\n城市：桂林市\n地址：王城路1号",
+      "metadata": {
+        "chunk_id": "a8c33dc49d12f5b622d3d18a39fb3418",
+        "source": "amap_place_search",
+        "attraction_name": "独秀峰·王城景区",
+        "attraction_type": "风景名胜;风景名胜;国家级景点",
+        "chunk_index": 8,
+        "content_hash": "5cd1fb2b434d4926c070506353dfcf7e",
+        "address": "王城路1号",
+        "city": "桂林市",
+        "district": "秀峰区",
+        "source_excel": "",
+        "latitude": 25.281648,
+        "longitude": 110.299118
+      }
+    },
+    {
+      "id": "a194e373f12a8bb8b592a64e9c21cdab",
+      "text": "景点名称：桂林市两江四湖景区\n景点类型：风景名胜;风景名胜;国家级景点\n城市：桂林市\n地址：杉湖北路",
+      "metadata": {
+        "chunk_id": "a194e373f12a8bb8b592a64e9c21cdab",
+        "source": "amap_place_search",
+        "attraction_name": "桂林市两江四湖景区",
+        "attraction_type": "风景名胜;风景名胜;国家级景点",
+        "chunk_index": 9,
+        "content_hash": "6bc4cbf6098cd68675913f2946fb207a",
+        "address": "杉湖北路",
+        "city": "桂林市",
+        "district": "秀峰区",
+        "source_excel": "",
+        "latitude": 25.27269,
+        "longitude": 110.295526
+      }
+    },
+    {
+      "id": "c8a36e6b8cac9720d7a89c5648c4b3cc",
+      "text": "景点名称：桂林山水甲天下\n景点类型：风景名胜;风景名胜;风景名胜\n城市：桂林市\n地址：王城路1号独秀峰·王城景区读书岩",
+      "metadata": {
+        "chunk_id": "c8a36e6b8cac9720d7a89c5648c4b3cc",
+        "source": "amap_place_search",
+        "attraction_name": "桂林山水甲天下",
+        "attraction_type": "风景名胜;风景名胜;风景名胜",
+        "chunk_index": 10,
+        "content_hash": "f21f6cccf4c327fb17f5316cbaa969d0",
+        "address": "王城路1号独秀峰·王城景区读书岩",
+        "city": "桂林市",
+        "district": "秀峰区",
+        "source_excel": "",
+        "latitude": 25.283144,
+        "longitude": 110.299411
+      }
+    },
+    {
+      "id": "c642eef4fc2c9f8d118b0ac8eda49069",
+      "text": "景点名称：日月双塔文化公园\n景点类型：风景名胜;公园广场;公园\n城市：桂林市\n地址：文明路榕杉湖景区内",
+      "metadata": {
+        "chunk_id": "c642eef4fc2c9f8d118b0ac8eda49069",
+        "source": "amap_place_search",
+        "attraction_name": "日月双塔文化公园",
+        "attraction_type": "风景名胜;公园广场;公园",
+        "chunk_index": 11,
+        "content_hash": "2a7cd137a0da7b80b9eecbce50706155",
+        "address": "文明路榕杉湖景区内",
+        "city": "桂林市",
+        "district": "象山区",
+        "source_excel": "",
+        "latitude": 25.270937,
+        "longitude": 110.294079
+      }
+    },
+    {
+      "id": "2e65bb2472bb2add3690b10073026b4e",
+      "text": "景点名称：千里江山图景区\n景点类型：风景名胜;风景名胜;风景名胜\n城市：桂林市\n地址：阳朔千里江山图大型水墨画摄影基地东侧",
+      "metadata": {
+        "chunk_id": "2e65bb2472bb2add3690b10073026b4e",
+        "source": "amap_place_search",
+        "attraction_name": "千里江山图景区",
+        "attraction_type": "风景名胜;风景名胜;风景名胜",
+        "chunk_index": 12,
+        "content_hash": "15efae74b949751e79e13de796c797ce",
+        "address": "阳朔千里江山图大型水墨画摄影基地东侧",
+        "city": "桂林市",
+        "district": "阳朔县",
+        "source_excel": "",
+        "latitude": 24.909652,
+        "longitude": 110.410969
+      }
+    },
+    {
+      "id": "79f8f4ca9c003ba0b70268b34c281e92",
+      "text": "景点名称：千里江山图大型水墨画打卡地\n景点类型：风景名胜;风景名胜;风景名胜\n城市：桂林市\n地址：葡萄镇杨梅岭下村路口东南2公里",
+      "metadata": {
+        "chunk_id": "79f8f4ca9c003ba0b70268b34c281e92",
+        "source": "amap_place_search",
+        "attraction_name": "千里江山图大型水墨画打卡地",
+        "attraction_type": "风景名胜;风景名胜;风景名胜",
+        "chunk_index": 13,
+        "content_hash": "b1b3931f185d222c42b9d0f29401f871",
+        "address": "葡萄镇杨梅岭下村路口东南2公里",
+        "city": "桂林市",
+        "district": "阳朔县",
+        "source_excel": "",
+        "latitude": 24.909773,
+        "longitude": 110.410986
+      }
+    },
+    {
+      "id": "344fae06bfbc6fd003910f16dac6881f",
+      "text": "景点名称：相公山观景台\n景点类型：风景名胜;风景名胜;观景点\n城市：桂林市\n地址：兴坪镇荷包山村",
+      "metadata": {
+        "chunk_id": "344fae06bfbc6fd003910f16dac6881f",
+        "source": "amap_place_search",
+        "attraction_name": "相公山观景台",
+        "attraction_type": "风景名胜;风景名胜;观景点",
+        "chunk_index": 14,
+        "content_hash": "08fd2293eff211b7aa6a9d1de61cbd9a",
+        "address": "兴坪镇荷包山村",
+        "city": "桂林市",
+        "district": "阳朔县",
+        "source_excel": "",
+        "latitude": 24.923009,
+        "longitude": 110.483707
+      }
+    },
+    {
+      "id": "e1833da07218178e686eca9e32b2a1fc",
+      "text": "景点名称：东西巷\n景点类型：风景名胜;风景名胜相关;旅游景点\n城市：桂林市\n地址：秀峰街道解放东路18号",
+      "metadata": {
+        "chunk_id": "e1833da07218178e686eca9e32b2a1fc",
+        "source": "amap_place_search",
+        "attraction_name": "东西巷",
+        "attraction_type": "风景名胜;风景名胜相关;旅游景点",
+        "chunk_index": 15,
+        "content_hash": "9aeed261933c082d650e74e393bbc6ec",
+        "address": "秀峰街道解放东路18号",
+        "city": "桂林市",
+        "district": "秀峰区",
+        "source_excel": "",
+        "latitude": 25.278717,
+        "longitude": 110.299731
+      }
+    },
+    {
+      "id": "adb15527259a0cf121c4a064d4380732",
+      "text": "景点名称：杨堤码头\n景点类型：风景名胜;风景名胜;风景名胜\n城市：桂林市\n地址：杨提乡漓江景区杨堤风光内",
+      "metadata": {
+        "chunk_id": "adb15527259a0cf121c4a064d4380732",
+        "source": "amap_place_search",
+        "attraction_name": "杨堤码头",
+        "attraction_type": "风景名胜;风景名胜;风景名胜",
+        "chunk_index": 16,
+        "content_hash": "2ed843fdec3aa9e53128b733e3e46ce6",
+        "address": "杨提乡漓江景区杨堤风光内",
+        "city": "桂林市",
+        "district": "阳朔县",
+        "source_excel": "",
+        "latitude": 24.992979,
+        "longitude": 110.454812
+      }
+    },
+    {
+      "id": "0b200e1727ef8a7d4e3a979488468def",
+      "text": "景点名称：骥马码头\n景点类型：风景名胜;风景名胜;风景名胜\n城市：桂林市\n地址：岭上村",
+      "metadata": {
+        "chunk_id": "0b200e1727ef8a7d4e3a979488468def",
+        "source": "amap_place_search",
+        "attraction_name": "骥马码头",
+        "attraction_type": "风景名胜;风景名胜;风景名胜",
+        "chunk_index": 17,
+        "content_hash": "3ff4b1ba33f1c93758dfd9924da3a176",
+        "address": "岭上村",
+        "city": "桂林市",
+        "district": "阳朔县",
+        "source_excel": "",
+        "latitude": 24.757932,
+        "longitude": 110.449705
+      }
+    },
+    {
+      "id": "eb10b8a4891ba3ae99206c96da2194bc",
+      "text": "景点名称：桂林中心广场\n景点类型：风景名胜;公园广场;城市广场\n城市：桂林市\n地址：依仁路22号(八桂大厦对面)",
+      "metadata": {
+        "chunk_id": "eb10b8a4891ba3ae99206c96da2194bc",
+        "source": "amap_place_search",
+        "attraction_name": "桂林中心广场",
+        "attraction_type": "风景名胜;公园广场;城市广场",
+        "chunk_index": 18,
+        "content_hash": "ceeba4c5fa199eef2806f27da0fe3809",
+        "address": "依仁路22号(八桂大厦对面)",
+        "city": "桂林市",
+        "district": "秀峰区",
+        "source_excel": "",
+        "latitude": 25.275021,
+        "longitude": 110.295953
+      }
+    },
+    {
+      "id": "08317e18835fe9fc3f03a1b09887a4e4",
+      "text": "景点名称：银子岩景区\n景点类型：风景名胜;风景名胜;国家级景点\n城市：桂林市\n地址：马岭小青山",
+      "metadata": {
+        "chunk_id": "08317e18835fe9fc3f03a1b09887a4e4",
+        "source": "amap_place_search",
+        "attraction_name": "银子岩景区",
+        "attraction_type": "风景名胜;风景名胜;国家级景点",
+        "chunk_index": 19,
+        "content_hash": "dd0e69a2f0ea1692ec4e9ae8fbd1b23e",
+        "address": "马岭小青山",
+        "city": "桂林市",
+        "district": "荔浦市",
+        "source_excel": "",
+        "latitude": 24.639974,
+        "longitude": 110.435938
+      }
+    },
+    {
+      "id": "a6d20bdd34cfbd37ea64b19298c04acc",
+      "text": "景点名称：桂林兴坪漓江(20元人民币背景)\n景点类型：风景名胜;风景名胜;风景名胜\n城市：桂林市\n地址：阳朔县",
+      "metadata": {
+        "chunk_id": "a6d20bdd34cfbd37ea64b19298c04acc",
+        "source": "amap_place_search",
+        "attraction_name": "桂林兴坪漓江(20元人民币背景)",
+        "attraction_type": "风景名胜;风景名胜;风景名胜",
+        "chunk_index": 20,
+        "content_hash": "8ce3dea7387f68fe1caa7727481038b9",
+        "address": "",
+        "city": "桂林市",
+        "district": "阳朔县",
+        "source_excel": "",
+        "latitude": 24.922631,
+        "longitude": 110.520175
+      }
+    },
+    {
+      "id": "451005d8c5988d81d7d2798603e98938",
+      "text": "景点名称：信昌·桂海晴岚景区\n景点类型：风景名胜;风景名胜;风景名胜\n城市：桂林市\n地址：航天路22号",
+      "metadata": {
+        "chunk_id": "451005d8c5988d81d7d2798603e98938",
+        "source": "amap_place_search",
+        "attraction_name": "信昌·桂海晴岚景区",
+        "attraction_type": "风景名胜;风景名胜;风景名胜",
+        "chunk_index": 21,
+        "content_hash": "6db77cc0c5c77e03843c1be7b4c0f693",
+        "address": "航天路22号",
+        "city": "桂林市",
+        "district": "七星区",
+        "source_excel": "",
+        "latitude": 25.265909,
+        "longitude": 110.359652
+      }
+    },
+    {
+      "id": "b74205edf268100572246defe357da9d",
+      "text": "景点名称：龙脊梯田金坑大寨\n景点类型：风景名胜;风景名胜;风景名胜\n城市：桂林市\n地址：龙脊镇552乡道321国道路口附近龙脊梯田风景名胜区内(北侧)",
+      "metadata": {
+        "chunk_id": "b74205edf268100572246defe357da9d",
+        "source": "amap_place_search",
+        "attraction_name": "龙脊梯田金坑大寨",
+        "attraction_type": "风景名胜;风景名胜;风景名胜",
+        "chunk_index": 22,
+        "content_hash": "1df92195a4019a58aa6604f51406be83",
+        "address": "龙脊镇552乡道321国道路口附近龙脊梯田风景名胜区内(北侧)",
+        "city": "桂林市",
+        "district": "龙胜各族自治县",
+        "source_excel": "",
+        "latitude": 25.805425,
+        "longitude": 110.152361
+      }
+    },
+    {
+      "id": "b3dc12413ee158d129351d13822ce0dc",
+      "text": "景点名称：红岩旅游区\n景点类型：风景名胜;风景名胜;风景名胜\n城市：桂林市\n地址：恭城瑶族自治县",
+      "metadata": {
+        "chunk_id": "b3dc12413ee158d129351d13822ce0dc",
+        "source": "amap_place_search",
+        "attraction_name": "红岩旅游区",
+        "attraction_type": "风景名胜;风景名胜;风景名胜",
+        "chunk_index": 23,
+        "content_hash": "764fda1004fecd4de0ba6dbc5723aed5",
+        "address": "",
+        "city": "桂林市",
+        "district": "恭城瑶族自治县",
+        "source_excel": "",
+        "latitude": 24.728617,
+        "longitude": 110.860572
+      }
+    },
+    {
+      "id": "8ca5417afd34b61fe0d5cebff06e1db3",
+      "text": "景点名称：桂林千古情景区\n景点类型：风景名胜;风景名胜;风景名胜\n城市：桂林市\n地址：龙岳路87号",
+      "metadata": {
+        "chunk_id": "8ca5417afd34b61fe0d5cebff06e1db3",
+        "source": "amap_place_search",
+        "attraction_name": "桂林千古情景区",
+        "attraction_type": "风景名胜;风景名胜;风景名胜",
+        "chunk_index": 24,
+        "content_hash": "6bad5bf6c7b1b5c76f752faaa2c55a37",
+        "address": "龙岳路87号",
+        "city": "桂林市",
+        "district": "阳朔县",
+        "source_excel": "",
+        "latitude": 24.770761,
+        "longitude": 110.468197
+      }
+    }
+  ]
+}
